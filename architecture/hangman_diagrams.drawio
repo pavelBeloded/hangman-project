@@ -1,196 +1,163 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" pages="3">
   <diagram id="uc-diagram" name="Use Case">
-    <mxGraphModel dx="1470" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="1393" dy="952" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-
-        <!-- Граница системы -->
-        <mxCell id="uc-frame" value="Игра Виселица" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=70;height=40;fillColor=none;" vertex="1">
-          <mxGeometry x="90" y="30" width="680" height="740" as="geometry" />
+        <mxCell id="uc-frame" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=70;height=40;fillColor=none;" value="Игра Виселица" vertex="1">
+          <mxGeometry height="740" width="680" x="90" y="30" as="geometry" />
         </mxCell>
-
-        <!-- Актор Игрок -->
-        <mxCell id="uc-actor-player" value="Игрок" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=none;" vertex="1">
-          <mxGeometry x="20" y="310" width="30" height="60" as="geometry" />
+        <mxCell id="uc-actor-player" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=none;" value="Игрок" vertex="1">
+          <mxGeometry height="60" width="30" x="20" y="310" as="geometry" />
         </mxCell>
-
-        <!-- Актор Система -->
-        <mxCell id="uc-actor-system" value="Система" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=none;" vertex="1">
-          <mxGeometry x="840" y="450" width="30" height="60" as="geometry" />
+        <mxCell id="uc-actor-system" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=none;" value="Система" vertex="1">
+          <mxGeometry height="60" width="30" x="840" y="450" as="geometry" />
         </mxCell>
-
-        <!-- Use Cases -->
-        <mxCell id="uc-1" value="Угадать букву" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;" vertex="1">
-          <mxGeometry x="160" y="80" width="160" height="60" as="geometry" />
+        <mxCell id="uc-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;" value="Угадать букву" vertex="1">
+          <mxGeometry height="60" width="160" x="160" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="uc-2" value="Начать новую игру" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;" vertex="1">
-          <mxGeometry x="420" y="80" width="160" height="60" as="geometry" />
+        <mxCell id="uc-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;" value="Начать новую игру" vertex="1">
+          <mxGeometry height="60" width="160" x="420" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="uc-3" value="Запросить подсказку" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;" vertex="1">
-          <mxGeometry x="160" y="240" width="160" height="60" as="geometry" />
+        <mxCell id="uc-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;" value="Запросить подсказку" vertex="1">
+          <mxGeometry height="60" width="160" x="200" y="260" as="geometry" />
         </mxCell>
-        <mxCell id="uc-4" value="Ответить на вопрос" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;" vertex="1">
-          <mxGeometry x="160" y="400" width="160" height="60" as="geometry" />
+        <mxCell id="uc-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;" value="Ответить на вопрос" vertex="1">
+          <mxGeometry height="60" width="160" x="160" y="400" as="geometry" />
         </mxCell>
-        <mxCell id="uc-5" value="Получить подсказку" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;" vertex="1">
-          <mxGeometry x="160" y="560" width="160" height="60" as="geometry" />
+        <mxCell id="uc-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;" value="Получить подсказку" vertex="1">
+          <mxGeometry height="60" width="160" x="160" y="560" as="geometry" />
         </mxCell>
-        <mxCell id="uc-6" value="Получить вопрос по Python" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;" vertex="1">
-          <mxGeometry x="440" y="400" width="190" height="60" as="geometry" />
+        <mxCell id="uc-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;" value="Получить вопрос по Python" vertex="1">
+          <mxGeometry height="60" width="190" x="440" y="400" as="geometry" />
         </mxCell>
-        <mxCell id="uc-7" value="Открыть случайную букву" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;" vertex="1">
-          <mxGeometry x="440" y="560" width="190" height="60" as="geometry" />
+        <mxCell id="uc-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;" value="Открыть случайную букву" vertex="1">
+          <mxGeometry height="60" width="190" x="440" y="560" as="geometry" />
         </mxCell>
-
-        <!-- Игрок → use cases -->
-        <mxCell id="uc-e1" edge="1" parent="1" source="uc-actor-player" target="uc-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;">
+        <mxCell id="uc-e1" edge="1" parent="1" source="uc-actor-player" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;" target="uc-1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="uc-e2" edge="1" parent="1" source="uc-actor-player" target="uc-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;">
+        <mxCell id="uc-e2" edge="1" parent="1" source="uc-actor-player" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;" target="uc-2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="uc-e3" edge="1" parent="1" source="uc-actor-player" target="uc-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;">
+        <mxCell id="uc-e3" edge="1" parent="1" source="uc-actor-player" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;" target="uc-3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="uc-e4" edge="1" parent="1" source="uc-actor-player" target="uc-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;">
+        <mxCell id="uc-e4" edge="1" parent="1" source="uc-actor-player" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;" target="uc-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-
-        <!-- Система → use cases -->
-        <mxCell id="uc-e8" edge="1" parent="1" source="uc-actor-system" target="uc-6" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;">
+        <mxCell id="uc-e8" edge="1" parent="1" source="uc-actor-system" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;" target="uc-6">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="uc-e9" edge="1" parent="1" source="uc-actor-system" target="uc-7" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;">
+        <mxCell id="uc-e9" edge="1" parent="1" source="uc-actor-system" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;" target="uc-7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-
-        <!-- <<include>> связи -->
-        <mxCell id="uc-inc1" edge="1" parent="1" source="uc-3" target="uc-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;dashed=1;">
+        <mxCell id="uc-inc1" edge="1" parent="1" source="uc-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;dashed=1;" target="uc-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="uc-inc1-lbl" connectable="0" parent="uc-inc1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;&lt;include&gt;&gt;" vertex="1">
-          <mxGeometry relative="1" x="-0.2" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        <mxCell id="uc-inc1-lbl" connectable="0" parent="uc-inc1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&amp;lt;&amp;lt;Расширить&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-
-        <mxCell id="uc-inc2" edge="1" parent="1" source="uc-4" target="uc-5" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;dashed=1;">
+        <mxCell id="uc-inc2" edge="1" parent="1" source="uc-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;dashed=1;" target="uc-5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="uc-inc2-lbl" connectable="0" parent="uc-inc2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;&lt;include&gt;&gt;" vertex="1">
-          <mxGeometry relative="1" x="-0.2" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        <mxCell id="-8ah0_T8XjhESpzVGxL6-4" connectable="0" parent="uc-inc2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&amp;lt;&amp;lt;Расширить&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2178" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-
-        <mxCell id="uc-inc3" edge="1" parent="1" source="uc-5" target="uc-7" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;dashed=1;">
+        <mxCell id="uc-inc3" edge="1" parent="1" source="uc-5" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;dashed=1;" target="uc-7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="uc-inc3-lbl" connectable="0" parent="uc-inc3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;&lt;include&gt;&gt;" vertex="1">
-          <mxGeometry relative="1" x="-0.2" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        <mxCell id="-8ah0_T8XjhESpzVGxL6-5" connectable="0" parent="uc-inc3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&amp;lt;&amp;lt;Расширить&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2109" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-
-        <!-- <<extend>> связь -->
-        <mxCell id="uc-ext1" edge="1" parent="1" source="uc-4" target="uc-6" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;dashed=1;">
+        <mxCell id="uc-ext1" edge="1" parent="1" source="uc-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=none;dashed=1;" target="uc-6">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="uc-ext1-lbl" connectable="0" parent="uc-ext1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;&lt;extend&gt;&gt;" vertex="1">
-          <mxGeometry relative="1" x="0.2" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        <mxCell id="uc-ext1-lbl" connectable="0" parent="uc-ext1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&amp;lt;&amp;lt;Расширить&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2" as="geometry">
+            <mxPoint x="-22" as="offset" />
+          </mxGeometry>
         </mxCell>
-
       </root>
     </mxGraphModel>
   </diagram>
-
   <diagram id="act-diagram" name="Диаграмма активности">
-    <mxGraphModel dx="1470" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="1470" dy="1004" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-
-        <!-- Начало -->
-        <mxCell id="act-start" value="" parent="1" style="ellipse;html=1;shape=mxgraph.flowchart.start_2;fillColor=#000000;fontSize=28;fontColor=#ffffff;strokeColor=#000000;" vertex="1">
-          <mxGeometry x="555" y="20" width="40" height="40" as="geometry" />
+        <mxCell id="act-start" parent="1" style="ellipse;html=1;shape=mxgraph.flowchart.start_2;fillColor=#000000;fontSize=28;fontColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="555" y="20" as="geometry" />
         </mxCell>
-
-        <!-- Шаги до нажатия кнопки -->
-        <mxCell id="act-1" value="Нажать кнопку «💡 Подсказка»" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1">
-          <mxGeometry x="460" y="100" width="230" height="50" as="geometry" />
+        <mxCell id="act-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" value="Нажать кнопку «💡 Подсказка»" vertex="1">
+          <mxGeometry height="50" width="230" x="460" y="100" as="geometry" />
         </mxCell>
-        <mxCell id="act-2" value="Получить случайный&lt;br&gt;неиспользованный вопрос&lt;br&gt;(QuestionBank)" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1">
-          <mxGeometry x="460" y="190" width="230" height="60" as="geometry" />
+        <mxCell id="act-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" value="Получить случайный&lt;br&gt;неиспользованный вопрос&lt;br&gt;(QuestionBank)" vertex="1">
+          <mxGeometry height="60" width="230" x="460" y="190" as="geometry" />
         </mxCell>
-        <mxCell id="act-3" value="Открыть HintDialog&lt;br&gt;(показать вопрос)" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1">
-          <mxGeometry x="460" y="295" width="230" height="50" as="geometry" />
+        <mxCell id="act-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" value="Открыть HintDialog&lt;br&gt;(показать вопрос)" vertex="1">
+          <mxGeometry height="50" width="230" x="460" y="295" as="geometry" />
         </mxCell>
-
-        <!-- Ромб: отвечает? -->
-        <mxCell id="act-d1" value="Пользователь&lt;br&gt;отправил ответ?" parent="1" style="rhombus;whiteSpace=wrap;html=1;" vertex="1">
-          <mxGeometry x="487" y="390" width="176" height="80" as="geometry" />
+        <mxCell id="act-d1" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Пользователь&lt;br&gt;отправил ответ?" vertex="1">
+          <mxGeometry height="80" width="176" x="487" y="390" as="geometry" />
         </mxCell>
-
-        <!-- Ветка НЕТ (закрыл без ответа) -->
-        <mxCell id="act-no1" value="Закрыть диалог&lt;br&gt;(«Вернуться к игре»)" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1">
-          <mxGeometry x="200" y="400" width="190" height="60" as="geometry" />
+        <mxCell id="act-no1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" value="Закрыть диалог&lt;br&gt;(«Вернуться к игре»)" vertex="1">
+          <mxGeometry height="60" width="190" x="200" y="400" as="geometry" />
         </mxCell>
-        <mxCell id="act-no1-res" value="Кнопка «💡»&lt;br&gt;остаётся активной" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1">
-          <mxGeometry x="200" y="510" width="190" height="50" as="geometry" />
+        <mxCell id="act-no1-res" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" value="Кнопка «💡»&lt;br&gt;остаётся активной" vertex="1">
+          <mxGeometry height="50" width="190" x="200" y="510" as="geometry" />
         </mxCell>
-
-        <!-- Ромб: ответ верный? -->
-        <mxCell id="act-d2" value="Ответ&lt;br&gt;верный?" parent="1" style="rhombus;whiteSpace=wrap;html=1;" vertex="1">
-          <mxGeometry x="487" y="520" width="176" height="80" as="geometry" />
+        <mxCell id="act-d2" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Ответ&lt;br&gt;верный?" vertex="1">
+          <mxGeometry height="80" width="176" x="487" y="520" as="geometry" />
         </mxCell>
-
-        <!-- Ветка ВЕРНО -->
-        <mxCell id="act-yes-letter" value="Открыть случайную&lt;br&gt;не угаданную букву&lt;br&gt;(reveal_random_letter)" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1">
-          <mxGeometry x="740" y="510" width="210" height="60" as="geometry" />
+        <mxCell id="act-yes-letter" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" value="Открыть случайную&lt;br&gt;не угаданную букву&lt;br&gt;(reveal_random_letter)" vertex="1">
+          <mxGeometry height="60" width="210" x="740" y="530" as="geometry" />
         </mxCell>
-        <mxCell id="act-yes-block" value="Заблокировать кнопку «💡»&lt;br&gt;(hint_used = True)" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1">
-          <mxGeometry x="740" y="620" width="210" height="50" as="geometry" />
+        <mxCell id="act-yes-block" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" value="Заблокировать кнопку «💡»&lt;br&gt;(hint_used = True)" vertex="1">
+          <mxGeometry height="50" width="210" x="740" y="620" as="geometry" />
         </mxCell>
-
-        <!-- Ветка НЕВЕРНО -->
-        <mxCell id="act-wrong-msg" value="Показать сообщение&lt;br&gt;«Неверный ответ»" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1">
-          <mxGeometry x="460" y="660" width="230" height="50" as="geometry" />
+        <mxCell id="act-wrong-msg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" value="Показать сообщение&lt;br&gt;«Неверный ответ»" vertex="1">
+          <mxGeometry height="50" width="230" x="460" y="660" as="geometry" />
         </mxCell>
-        <mxCell id="act-wrong-block" value="Заблокировать кнопку «💡»&lt;br&gt;(hint_used = True)" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1">
-          <mxGeometry x="460" y="760" width="230" height="50" as="geometry" />
+        <mxCell id="act-wrong-block" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" value="Заблокировать кнопку «💡»&lt;br&gt;(hint_used = True)" vertex="1">
+          <mxGeometry height="50" width="230" x="460" y="760" as="geometry" />
         </mxCell>
-
-        <!-- Продолжить игру -->
-        <mxCell id="act-continue" value="Продолжить игру" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" vertex="1">
-          <mxGeometry x="487" y="870" width="176" height="50" as="geometry" />
+        <mxCell id="act-continue" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;" value="Продолжить игру" vertex="1">
+          <mxGeometry height="50" width="176" x="487" y="870" as="geometry" />
         </mxCell>
-
-        <!-- Конец -->
-        <mxCell id="act-end" value="" parent="1" style="ellipse;html=1;shape=mxgraph.flowchart.start_2;fillColor=#000000;fontSize=28;strokeColor=#000000;double=1;" vertex="1">
-          <mxGeometry x="555" y="960" width="40" height="40" as="geometry" />
+        <mxCell id="act-end" parent="1" style="ellipse;html=1;shape=mxgraph.flowchart.start_2;fillColor=#000000;fontSize=28;strokeColor=#000000;double=1;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="555" y="960" as="geometry" />
         </mxCell>
-
-        <!-- Стрелки -->
-        <mxCell id="act-arr1" edge="1" parent="1" source="act-start" target="act-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+        <mxCell id="act-arr1" edge="1" parent="1" source="act-start" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="act-1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="act-arr2" edge="1" parent="1" source="act-1" target="act-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+        <mxCell id="act-arr2" edge="1" parent="1" source="act-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="act-2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="act-arr3" edge="1" parent="1" source="act-2" target="act-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+        <mxCell id="act-arr3" edge="1" parent="1" source="act-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="act-3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="act-arr4" edge="1" parent="1" source="act-3" target="act-d1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+        <mxCell id="act-arr4" edge="1" parent="1" source="act-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="act-d1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-
-        <!-- Нет ответа (влево) -->
-        <mxCell id="act-arr-no1" edge="1" parent="1" source="act-d1" target="act-no1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;">
+        <mxCell id="act-arr-no1" edge="1" parent="1" source="act-d1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="act-no1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="act-arr-no1-lbl" connectable="0" parent="act-arr-no1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Нет (закрыл)" vertex="1">
-          <mxGeometry relative="1" x="-0.1" y="-10" as="geometry"><mxPoint as="offset" /></mxGeometry>
+          <mxGeometry relative="1" x="-0.1" y="-10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-
-        <mxCell id="act-arr-no2" edge="1" parent="1" source="act-no1" target="act-no1-res" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+        <mxCell id="act-arr-no2" edge="1" parent="1" source="act-no1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="act-no1-res">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="act-arr-no3" edge="1" parent="1" source="act-no1-res" target="act-continue" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;">
+        <mxCell id="act-arr-no3" edge="1" parent="1" source="act-no1-res" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="act-continue">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="420" y="535" />
@@ -198,27 +165,26 @@
             </Array>
           </mxGeometry>
         </mxCell>
-
-        <!-- Да (отправил) -->
-        <mxCell id="act-arr-yes1" edge="1" parent="1" source="act-d1" target="act-d2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+        <mxCell id="act-arr-yes1" edge="1" parent="1" source="act-d1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="act-d2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="act-arr-yes1-lbl" connectable="0" parent="act-arr-yes1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Да" vertex="1">
-          <mxGeometry relative="1" x="0.2" as="geometry"><mxPoint as="offset" /></mxGeometry>
+          <mxGeometry relative="1" x="0.2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-
-        <!-- Верный ответ (вправо) -->
-        <mxCell id="act-arr-correct1" edge="1" parent="1" source="act-d2" target="act-yes-letter" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+        <mxCell id="act-arr-correct1" edge="1" parent="1" source="act-d2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="act-yes-letter">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="act-arr-correct1-lbl" connectable="0" parent="act-arr-correct1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Верно" vertex="1">
-          <mxGeometry relative="1" x="-0.2" y="-10" as="geometry"><mxPoint as="offset" /></mxGeometry>
+          <mxGeometry relative="1" x="-0.2" y="-10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-
-        <mxCell id="act-arr-correct2" edge="1" parent="1" source="act-yes-letter" target="act-yes-block" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+        <mxCell id="act-arr-correct2" edge="1" parent="1" source="act-yes-letter" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="act-yes-block">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="act-arr-correct3" edge="1" parent="1" source="act-yes-block" target="act-continue" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;">
+        <mxCell id="act-arr-correct3" edge="1" parent="1" source="act-yes-block" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="act-continue">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="720" y="645" />
@@ -226,211 +192,188 @@
             </Array>
           </mxGeometry>
         </mxCell>
-
-        <!-- Неверный ответ (вниз) -->
-        <mxCell id="act-arr-wrong1" edge="1" parent="1" source="act-d2" target="act-wrong-msg" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+        <mxCell id="act-arr-wrong1" edge="1" parent="1" source="act-d2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="act-wrong-msg">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="act-arr-wrong1-lbl" connectable="0" parent="act-arr-wrong1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Неверно" vertex="1">
-          <mxGeometry relative="1" x="0.2" as="geometry"><mxPoint as="offset" /></mxGeometry>
+          <mxGeometry relative="1" x="0.2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-
-        <mxCell id="act-arr-wrong2" edge="1" parent="1" source="act-wrong-msg" target="act-wrong-block" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+        <mxCell id="act-arr-wrong2" edge="1" parent="1" source="act-wrong-msg" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="act-wrong-block">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="act-arr-wrong3" edge="1" parent="1" source="act-wrong-block" target="act-continue" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+        <mxCell id="act-arr-wrong3" edge="1" parent="1" source="act-wrong-block" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="act-continue">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-
-        <mxCell id="act-arr-end" edge="1" parent="1" source="act-continue" target="act-end" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+        <mxCell id="act-arr-end" edge="1" parent="1" source="act-continue" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="act-end">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-
       </root>
     </mxGraphModel>
   </diagram>
-
   <diagram id="cls-diagram" name="Диаграмма классов">
-    <mxGraphModel dx="1470" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="1890" dy="1291" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-
-        <!-- ===================== QuestionBank ===================== -->
-        <mxCell id="cls-qb" value="QuestionBank" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1">
-          <mxGeometry x="20" y="60" width="260" height="260" as="geometry" />
+        <mxCell id="cls-qb" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="QuestionBank" vertex="1">
+          <mxGeometry height="216" width="260" x="290" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="cls-qb-sep1" value="- questions: list[dict]" parent="cls-qb" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-qb-sep1" parent="cls-qb" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- questions: list[dict]" vertex="1">
           <mxGeometry height="26" width="260" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="cls-qb-sep2" value="- used_ids: set[int]" parent="cls-qb" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-qb-sep2" parent="cls-qb" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- used_ids: set[int]" vertex="1">
           <mxGeometry height="26" width="260" y="52" as="geometry" />
         </mxCell>
-        <mxCell id="cls-qb-div" value="" parent="cls-qb" style="line;strokeColor=inherit;fillColor=none;" vertex="1">
+        <mxCell id="cls-qb-div" parent="cls-qb" style="line;strokeColor=inherit;fillColor=none;" value="" vertex="1">
           <mxGeometry height="8" width="260" y="78" as="geometry" />
         </mxCell>
-        <mxCell id="cls-qb-m1" value="+ __init__(questions_file: str)" parent="cls-qb" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-qb-m1" parent="cls-qb" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ __init__(questions_file: str)" vertex="1">
           <mxGeometry height="26" width="260" y="86" as="geometry" />
         </mxCell>
-        <mxCell id="cls-qb-m2" value="+ get_random_question() : dict" parent="cls-qb" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-qb-m2" parent="cls-qb" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ get_random_question() : dict" vertex="1">
           <mxGeometry height="26" width="260" y="112" as="geometry" />
         </mxCell>
-        <mxCell id="cls-qb-m3" value="+ mark_used(question_id: int)" parent="cls-qb" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-qb-m3" parent="cls-qb" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ mark_used(question_id: int)" vertex="1">
           <mxGeometry height="26" width="260" y="138" as="geometry" />
         </mxCell>
-        <mxCell id="cls-qb-m4" value="+ reset_session()" parent="cls-qb" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-qb-m4" parent="cls-qb" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ reset_session()" vertex="1">
           <mxGeometry height="26" width="260" y="164" as="geometry" />
         </mxCell>
-        <mxCell id="cls-qb-m5" value="+ check_answer(q: dict, ans: str) : bool" parent="cls-qb" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-qb-m5" parent="cls-qb" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ check_answer(q: dict, ans: str) : bool" vertex="1">
           <mxGeometry height="26" width="260" y="190" as="geometry" />
         </mxCell>
-
-        <!-- ===================== HintDialog ===================== -->
-        <mxCell id="cls-hd" value="HintDialog" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1">
-          <mxGeometry x="330" y="60" width="270" height="330" as="geometry" />
+        <mxCell id="cls-hd" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="HintDialog" vertex="1">
+          <mxGeometry height="288" width="270" x="90" y="370" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hd-note" value="«QDialog»" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontStyle=2;" vertex="1">
+        <mxCell id="cls-hd-note" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontStyle=2;" value="«QDialog»" vertex="1">
           <mxGeometry height="20" width="270" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hd-a1" value="- question: dict" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hd-a1" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- question: dict" vertex="1">
           <mxGeometry height="26" width="270" y="46" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hd-a2" value="- answered_correctly: bool" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hd-a2" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- answered_correctly: bool" vertex="1">
           <mxGeometry height="26" width="270" y="72" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hd-a3" value="- submitted: bool" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hd-a3" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- submitted: bool" vertex="1">
           <mxGeometry height="26" width="270" y="98" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hd-div" value="" parent="cls-hd" style="line;strokeColor=inherit;fillColor=none;" vertex="1">
+        <mxCell id="cls-hd-div" parent="cls-hd" style="line;strokeColor=inherit;fillColor=none;" value="" vertex="1">
           <mxGeometry height="8" width="270" y="124" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hd-m1" value="+ __init__(question: dict, parent)" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hd-m1" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ __init__(question: dict, parent)" vertex="1">
           <mxGeometry height="26" width="270" y="132" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hd-m2" value="- _build_ui()" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hd-m2" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- _build_ui()" vertex="1">
           <mxGeometry height="26" width="270" y="158" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hd-m3" value="- _add_choice_area(layout)" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hd-m3" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- _add_choice_area(layout)" vertex="1">
           <mxGeometry height="26" width="270" y="184" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hd-m4" value="- _add_input_area(layout)" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hd-m4" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- _add_input_area(layout)" vertex="1">
           <mxGeometry height="26" width="270" y="210" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hd-m5" value="- _add_code_area(layout)" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hd-m5" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- _add_code_area(layout)" vertex="1">
           <mxGeometry height="26" width="270" y="236" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hd-m6" value="- _evaluate(user_answer: str)" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hd-m6" parent="cls-hd" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- _evaluate(user_answer: str)" vertex="1">
           <mxGeometry height="26" width="270" y="262" as="geometry" />
         </mxCell>
-
-        <!-- ===================== HangmanGame ===================== -->
-        <mxCell id="cls-hg" value="HangmanGame" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1">
-          <mxGeometry x="650" y="20" width="280" height="500" as="geometry" />
+        <mxCell id="cls-hg" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="HangmanGame" vertex="1">
+          <mxGeometry height="500" width="280" x="650" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hg-note" value="«QWidget»" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontStyle=2;" vertex="1">
+        <mxCell id="cls-hg-note" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontStyle=2;" value="«QWidget»" vertex="1">
           <mxGeometry height="20" width="280" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hg-a1" value="- words: list" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hg-a1" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- words: list" vertex="1">
           <mxGeometry height="26" width="280" y="46" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hg-a2" value="- hangman_stages: list" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hg-a2" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- hangman_stages: list" vertex="1">
           <mxGeometry height="26" width="280" y="72" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hg-a3" value="- question_bank: QuestionBank" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hg-a3" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- question_bank: QuestionBank" vertex="1">
           <mxGeometry height="26" width="280" y="98" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hg-a4" value="- hint_used: bool" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hg-a4" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- hint_used: bool" vertex="1">
           <mxGeometry height="26" width="280" y="124" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hg-a5" value="- hint_button: QPushButton" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hg-a5" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- hint_button: QPushButton" vertex="1">
           <mxGeometry height="26" width="280" y="150" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hg-a6" value="- word: str" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hg-a6" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- word: str" vertex="1">
           <mxGeometry height="26" width="280" y="176" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hg-a7" value="- hidden_word: list" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hg-a7" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- hidden_word: list" vertex="1">
           <mxGeometry height="26" width="280" y="202" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hg-a8" value="- lives: int" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hg-a8" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- lives: int" vertex="1">
           <mxGeometry height="26" width="280" y="228" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hg-div" value="" parent="cls-hg" style="line;strokeColor=inherit;fillColor=none;" vertex="1">
+        <mxCell id="cls-hg-div" parent="cls-hg" style="line;strokeColor=inherit;fillColor=none;" value="" vertex="1">
           <mxGeometry height="8" width="280" y="254" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hg-m1" value="+ initUI()" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hg-m1" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ initUI()" vertex="1">
           <mxGeometry height="26" width="280" y="262" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hg-m2" value="+ start_new_game()" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hg-m2" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ start_new_game()" vertex="1">
           <mxGeometry height="26" width="280" y="288" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hg-m3" value="+ handle_letter_click()" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hg-m3" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ handle_letter_click()" vertex="1">
           <mxGeometry height="26" width="280" y="314" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hg-m4" value="+ on_hint_clicked()" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hg-m4" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ on_hint_clicked()" vertex="1">
           <mxGeometry height="26" width="280" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hg-m5" value="+ reveal_random_letter()" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hg-m5" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ reveal_random_letter()" vertex="1">
           <mxGeometry height="26" width="280" y="366" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hg-m6" value="+ update_ui()" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hg-m6" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ update_ui()" vertex="1">
           <mxGeometry height="26" width="280" y="392" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hg-m7" value="+ show_message(text, icon)" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hg-m7" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ show_message(text, icon)" vertex="1">
           <mxGeometry height="26" width="280" y="418" as="geometry" />
         </mxCell>
-        <mxCell id="cls-hg-m8" value="- _enable_all_letter_buttons()" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-hg-m8" parent="cls-hg" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- _enable_all_letter_buttons()" vertex="1">
           <mxGeometry height="26" width="280" y="444" as="geometry" />
         </mxCell>
-
-        <!-- ===================== MainApp ===================== -->
-        <mxCell id="cls-ma" value="MainApp" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1">
-          <mxGeometry x="650" y="570" width="280" height="190" as="geometry" />
+        <mxCell id="cls-ma" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="MainApp" vertex="1">
+          <mxGeometry height="190" width="280" x="650" y="570" as="geometry" />
         </mxCell>
-        <mxCell id="cls-ma-note" value="«QStackedWidget»" parent="cls-ma" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontStyle=2;" vertex="1">
+        <mxCell id="cls-ma-note" parent="cls-ma" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontStyle=2;" value="«QStackedWidget»" vertex="1">
           <mxGeometry height="20" width="280" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="cls-ma-a1" value="- menu: MainMenu" parent="cls-ma" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-ma-a1" parent="cls-ma" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- menu: MainMenu" vertex="1">
           <mxGeometry height="26" width="280" y="46" as="geometry" />
         </mxCell>
-        <mxCell id="cls-ma-a2" value="- game: HangmanGame" parent="cls-ma" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-ma-a2" parent="cls-ma" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- game: HangmanGame" vertex="1">
           <mxGeometry height="26" width="280" y="72" as="geometry" />
         </mxCell>
-        <mxCell id="cls-ma-div" value="" parent="cls-ma" style="line;strokeColor=inherit;fillColor=none;" vertex="1">
+        <mxCell id="cls-ma-div" parent="cls-ma" style="line;strokeColor=inherit;fillColor=none;" value="" vertex="1">
           <mxGeometry height="8" width="280" y="98" as="geometry" />
         </mxCell>
-        <mxCell id="cls-ma-m1" value="+ __init__()" parent="cls-ma" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-ma-m1" parent="cls-ma" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ __init__()" vertex="1">
           <mxGeometry height="26" width="280" y="106" as="geometry" />
         </mxCell>
-        <mxCell id="cls-ma-m2" value="+ initUI()" parent="cls-ma" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1">
+        <mxCell id="cls-ma-m2" parent="cls-ma" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ initUI()" vertex="1">
           <mxGeometry height="26" width="280" y="132" as="geometry" />
         </mxCell>
-
-        <!-- ===================== Связи ===================== -->
-
-        <!-- HangmanGame агрегация QuestionBank -->
-        <mxCell id="cls-rel1" edge="1" parent="1" source="cls-hg" target="cls-qb" style="endArrow=diamondThin;endFill=0;endSize=12;html=1;rounded=0;exitX=0;exitY=0.3;exitDx=0;exitDy=0;entryX=1;entryY=0.3;entryDx=0;entryDy=0;">
+        <mxCell id="cls-rel1" edge="1" parent="1" source="cls-hg-a1" style="endArrow=diamondThin;endFill=0;endSize=12;html=1;rounded=0;entryX=1;entryY=0.3;entryDx=0;entryDy=0;exitX=0;exitY=0.723;exitDx=0;exitDy=0;exitPerimeter=0;" target="cls-qb">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="640" y="90" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cls-rel2" edge="1" parent="1" source="cls-hg" style="dashed=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="cls-hd">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="cls-rel1-lbl" connectable="0" parent="cls-rel1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="агрегация" vertex="1">
-          <mxGeometry relative="1" y="-15" as="geometry"><mxPoint as="offset" /></mxGeometry>
-        </mxCell>
-
-        <!-- HangmanGame зависимость HintDialog -->
-        <mxCell id="cls-rel2" edge="1" parent="1" source="cls-hg" target="cls-hd" style="dashed=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="cls-rel2-lbl" connectable="0" parent="cls-rel2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="«creates»" vertex="1">
-          <mxGeometry relative="1" y="-15" as="geometry"><mxPoint as="offset" /></mxGeometry>
-        </mxCell>
-
-        <!-- MainApp композиция HangmanGame -->
-        <mxCell id="cls-rel3" edge="1" parent="1" source="cls-ma" target="cls-hg" style="endArrow=diamondThin;endFill=1;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;">
+        <mxCell id="cls-rel3" edge="1" parent="1" source="cls-ma" style="endArrow=diamondThin;endFill=1;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="cls-hg">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="cls-rel3-lbl" connectable="0" parent="cls-rel3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="композиция" vertex="1">
-          <mxGeometry relative="1" x="0.3" as="geometry"><mxPoint as="offset" /></mxGeometry>
+          <mxGeometry relative="1" x="0.3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-
       </root>
     </mxGraphModel>
   </diagram>
