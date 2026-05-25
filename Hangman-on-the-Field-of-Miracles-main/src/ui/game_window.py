@@ -40,7 +40,7 @@ class HangmanGame(QWidget):
         self.hangman_text = QTextEdit(self)
         self.hangman_text.setReadOnly(True)
         self.hangman_text.setFont(QFont('Courier', 18))
-        self.hangman_text.setStyleSheet("background-color: #f0f0f0; border: 2px solid #000;")
+        self.hangman_text.setStyleSheet("")  # цвета из styles.css
         layout.addWidget(self.hangman_text)
 
         self.word_label = QLabel(" ", self)

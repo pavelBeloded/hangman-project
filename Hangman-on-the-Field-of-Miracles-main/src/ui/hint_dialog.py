@@ -92,7 +92,7 @@ class HintDialog(QDialog):
         code_label = QLabel(code_text)
         code_label.setFont(QFont('Courier New', 12))
         code_label.setStyleSheet(
-            "background-color: #f4f4f4; border: 1px solid #ccc; padding: 8px;"
+            "background-color: #181825; border: 1px solid #45475a; padding: 8px; color: #a6e3a1;"
         )
         code_label.setWordWrap(True)
         layout.addWidget(code_label)
